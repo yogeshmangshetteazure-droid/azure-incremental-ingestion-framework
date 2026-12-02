@@ -1,0 +1,9 @@
+# Never commit secrets or real data
+*.env
+*.key
+secrets.*
+local.settings.json
+*.pem
+.ipynb_checkpoints/
+__pycache__/
+.DS_Store
